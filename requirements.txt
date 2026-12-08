@@ -1,2 +1,4 @@
 opencv-python
 numpy
+# T265 support was dropped after 2.53.1
+pyrealsense2==2.53.1.4623

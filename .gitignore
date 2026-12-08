@@ -1,1 +1,22 @@
+# environment / python
+.venv/
+__pycache__/
+*.py[cod]
+
+# reference repo (not ours)
 ref/
+
+# raw data & generated outputs: too big, regenerate with the scripts in src/
+calibration/
+calibration_old*/
+videos/
+video/
+*.avi
+*.mp4
+*.npz
+measurements.csv
+/rectify_demo.png
+*.bak
+
+# ...except the small proof files kept in sample/
+!sample/**
